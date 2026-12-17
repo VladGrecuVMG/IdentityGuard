@@ -1,0 +1,5 @@
+*.sqlite*
+node_modules/
+IdentityGuard.html
+.env*
+.DS_Store

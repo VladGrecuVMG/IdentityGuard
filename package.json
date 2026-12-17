@@ -1,0 +1,13 @@
+{
+  "name": "identityguard",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test",
+    "bundle": "node bundle.mjs"
+  }
+}
